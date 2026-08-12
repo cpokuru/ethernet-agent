@@ -1,0 +1,1052 @@
+[
+  {
+    "dm_path": "Device.DeviceInfo.X_RDKCENTRAL-COM_AutowanFeatureSupport",
+    "param_name": "X_RDKCENTRAL-COM_AutowanFeatureSupport",
+    "data_type": "boolean",
+    "writable": false,
+    "object_path": "Device.DeviceInfo",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.DeviceInfo.X_RDKCENTRAL-COM_xOpsDeviceMgmt.Logging.xOpsDMEthLogEnabled",
+    "param_name": "xOpsDMEthLogEnabled",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.DeviceInfo.X_RDKCENTRAL-COM_xOpsDeviceMgmt.Logging",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.DeviceInfo.X_RDKCENTRAL-COM_xOpsDeviceMgmt.Logging.xOpsDMEthLogPeriod",
+    "param_name": "xOpsDMEthLogPeriod",
+    "data_type": "unsignedInt",
+    "writable": true,
+    "object_path": "Device.DeviceInfo.X_RDKCENTRAL-COM_xOpsDeviceMgmt.Logging",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Alias",
+    "param_name": "Alias",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.Ethernet.Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.CurrentBitRate",
+    "param_name": "CurrentBitRate",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.DuplexMode",
+    "param_name": "DuplexMode",
+    "data_type": "string(mapped)",
+    "writable": true,
+    "object_path": "Device.Ethernet.Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Enable",
+    "param_name": "Enable",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.Ethernet.Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.LastChange",
+    "param_name": "LastChange",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.LowerLayers",
+    "param_name": "LowerLayers",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.Ethernet.Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.MACAddress",
+    "param_name": "MACAddress",
+    "data_type": "string",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.MaxBitRate",
+    "param_name": "MaxBitRate",
+    "data_type": "int",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Name",
+    "param_name": "Name",
+    "data_type": "string",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Stats.BroadcastPacketsReceived",
+    "param_name": "BroadcastPacketsReceived",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Stats.BroadcastPacketsSent",
+    "param_name": "BroadcastPacketsSent",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Stats.BytesReceived",
+    "param_name": "BytesReceived",
+    "data_type": "string",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Stats.BytesSent",
+    "param_name": "BytesSent",
+    "data_type": "string",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Stats.DiscardPacketsReceived",
+    "param_name": "DiscardPacketsReceived",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Stats.DiscardPacketsSent",
+    "param_name": "DiscardPacketsSent",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Stats.ErrorsReceived",
+    "param_name": "ErrorsReceived",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Stats.ErrorsSent",
+    "param_name": "ErrorsSent",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Stats.MulticastPacketsReceived",
+    "param_name": "MulticastPacketsReceived",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Stats.MulticastPacketsSent",
+    "param_name": "MulticastPacketsSent",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Stats.PacketsReceived",
+    "param_name": "PacketsReceived",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Stats.PacketsSent",
+    "param_name": "PacketsSent",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Stats.UnicastPacketsReceived",
+    "param_name": "UnicastPacketsReceived",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Stats.UnicastPacketsSent",
+    "param_name": "UnicastPacketsSent",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Stats.UnknownProtoPacketsReceived",
+    "param_name": "UnknownProtoPacketsReceived",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Status",
+    "param_name": "Status",
+    "data_type": "string(mapped)",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.Upstream",
+    "param_name": "Upstream",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.Ethernet.Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.X_CISCO_COM_AssociatedDevice",
+    "param_name": "X_CISCO_COM_AssociatedDevice",
+    "data_type": "string",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.X_RDKCENTRAL-COM_AssociatedDevice.1.MACAddress",
+    "param_name": "MACAddress",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.Ethernet.Interface.1.X_RDKCENTRAL-COM_AssociatedDevice.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.X_RDKCENTRAL-COM_AssociatedDevice.2.MACAddress",
+    "param_name": "MACAddress",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.Ethernet.Interface.1.X_RDKCENTRAL-COM_AssociatedDevice.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.1.X_RDKCENTRAL-COM_AssociatedDeviceNumberOfEntries",
+    "param_name": "X_RDKCENTRAL-COM_AssociatedDeviceNumberOfEntries",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.1",
+    "source": "auto",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Alias",
+    "param_name": "Alias",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.Ethernet.Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.CurrentBitRate",
+    "param_name": "CurrentBitRate",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.DuplexMode",
+    "param_name": "DuplexMode",
+    "data_type": "string(mapped)",
+    "writable": true,
+    "object_path": "Device.Ethernet.Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Enable",
+    "param_name": "Enable",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.Ethernet.Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.LastChange",
+    "param_name": "LastChange",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.LowerLayers",
+    "param_name": "LowerLayers",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.Ethernet.Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.MACAddress",
+    "param_name": "MACAddress",
+    "data_type": "string",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.MaxBitRate",
+    "param_name": "MaxBitRate",
+    "data_type": "int",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Name",
+    "param_name": "Name",
+    "data_type": "string",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Stats.BroadcastPacketsReceived",
+    "param_name": "BroadcastPacketsReceived",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Stats.BroadcastPacketsSent",
+    "param_name": "BroadcastPacketsSent",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Stats.BytesReceived",
+    "param_name": "BytesReceived",
+    "data_type": "string",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Stats.BytesSent",
+    "param_name": "BytesSent",
+    "data_type": "string",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Stats.DiscardPacketsReceived",
+    "param_name": "DiscardPacketsReceived",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Stats.DiscardPacketsSent",
+    "param_name": "DiscardPacketsSent",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Stats.ErrorsReceived",
+    "param_name": "ErrorsReceived",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Stats.ErrorsSent",
+    "param_name": "ErrorsSent",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Stats.MulticastPacketsReceived",
+    "param_name": "MulticastPacketsReceived",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Stats.MulticastPacketsSent",
+    "param_name": "MulticastPacketsSent",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Stats.PacketsReceived",
+    "param_name": "PacketsReceived",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Stats.PacketsSent",
+    "param_name": "PacketsSent",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Stats.UnicastPacketsReceived",
+    "param_name": "UnicastPacketsReceived",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Stats.UnicastPacketsSent",
+    "param_name": "UnicastPacketsSent",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Stats.UnknownProtoPacketsReceived",
+    "param_name": "UnknownProtoPacketsReceived",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2.Stats",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Status",
+    "param_name": "Status",
+    "data_type": "string(mapped)",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.Upstream",
+    "param_name": "Upstream",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.Ethernet.Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.X_CISCO_COM_AssociatedDevice",
+    "param_name": "X_CISCO_COM_AssociatedDevice",
+    "data_type": "string",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.X_RDKCENTRAL-COM_AssociatedDevice.1.MACAddress",
+    "param_name": "MACAddress",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.Ethernet.Interface.2.X_RDKCENTRAL-COM_AssociatedDevice.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.X_RDKCENTRAL-COM_AssociatedDevice.2.MACAddress",
+    "param_name": "MACAddress",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.Ethernet.Interface.2.X_RDKCENTRAL-COM_AssociatedDevice.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.Interface.2.X_RDKCENTRAL-COM_AssociatedDeviceNumberOfEntries",
+    "param_name": "X_RDKCENTRAL-COM_AssociatedDeviceNumberOfEntries",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.Interface.2",
+    "source": "auto",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.InterfaceNumberOfEntries",
+    "param_name": "InterfaceNumberOfEntries",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet",
+    "source": "auto",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDKCENTRAL-COM_EthHost_Sync",
+    "param_name": "X_RDKCENTRAL-COM_EthHost_Sync",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.Ethernet",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.1.X_RDKCENTRAL-COM_Name",
+    "param_name": "X_RDKCENTRAL-COM_Name",
+    "data_type": "string",
+    "writable": false,
+    "object_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.1.X_RDKCENTRAL-COM_Status",
+    "param_name": "X_RDKCENTRAL-COM_Status",
+    "data_type": "string(mapped)",
+    "writable": false,
+    "object_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.1.X_RDKCENTRAL-COM_Upstream",
+    "param_name": "X_RDKCENTRAL-COM_Upstream",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.1.X_RDKCENTRAL-COM_WanStatus",
+    "param_name": "X_RDKCENTRAL-COM_WanStatus",
+    "data_type": "string(mapped)",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.1.X_RDKCENTRAL-COM_WanValidated",
+    "param_name": "X_RDKCENTRAL-COM_WanValidated",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.2.X_RDKCENTRAL-COM_Name",
+    "param_name": "X_RDKCENTRAL-COM_Name",
+    "data_type": "string",
+    "writable": false,
+    "object_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.2.X_RDKCENTRAL-COM_Status",
+    "param_name": "X_RDKCENTRAL-COM_Status",
+    "data_type": "string(mapped)",
+    "writable": false,
+    "object_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.2.X_RDKCENTRAL-COM_Upstream",
+    "param_name": "X_RDKCENTRAL-COM_Upstream",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.2.X_RDKCENTRAL-COM_WanStatus",
+    "param_name": "X_RDKCENTRAL-COM_WanStatus",
+    "data_type": "string(mapped)",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.2.X_RDKCENTRAL-COM_WanValidated",
+    "param_name": "X_RDKCENTRAL-COM_WanValidated",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDKCENTRAL-COM_Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDKCENTRAL-COM_InterfaceNumberOfEntries",
+    "param_name": "X_RDKCENTRAL-COM_InterfaceNumberOfEntries",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet",
+    "source": "auto",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDKCENTRAL-COM_WAN.Enabled",
+    "param_name": "Enabled",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDKCENTRAL-COM_WAN",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDKCENTRAL-COM_WAN.Port",
+    "param_name": "Port",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet.X_RDKCENTRAL-COM_WAN",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.1.AddToLanBridge",
+    "param_name": "AddToLanBridge",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDK_Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.1.Enable",
+    "param_name": "Enable",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDK_Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.1.LowerLayers",
+    "param_name": "LowerLayers",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDK_Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.1.Name",
+    "param_name": "Name",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDK_Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.1.PortCapability",
+    "param_name": "PortCapability",
+    "data_type": "string(mapped)",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDK_Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.1.Status",
+    "param_name": "Status",
+    "data_type": "string(mapped)",
+    "writable": false,
+    "object_path": "Device.Ethernet.X_RDK_Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.1.Upstream",
+    "param_name": "Upstream",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDK_Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.1.WanConfigPort",
+    "param_name": "WanConfigPort",
+    "data_type": "boolean",
+    "writable": false,
+    "object_path": "Device.Ethernet.X_RDK_Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.1.WanStatus",
+    "param_name": "WanStatus",
+    "data_type": "string(mapped)",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDK_Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.1.WanValidated",
+    "param_name": "WanValidated",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDK_Interface.1",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.2.AddToLanBridge",
+    "param_name": "AddToLanBridge",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDK_Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.2.Enable",
+    "param_name": "Enable",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDK_Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.2.LowerLayers",
+    "param_name": "LowerLayers",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDK_Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.2.Name",
+    "param_name": "Name",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDK_Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.2.PortCapability",
+    "param_name": "PortCapability",
+    "data_type": "string(mapped)",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDK_Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.2.Status",
+    "param_name": "Status",
+    "data_type": "string(mapped)",
+    "writable": false,
+    "object_path": "Device.Ethernet.X_RDK_Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.2.Upstream",
+    "param_name": "Upstream",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDK_Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.2.WanConfigPort",
+    "param_name": "WanConfigPort",
+    "data_type": "boolean",
+    "writable": false,
+    "object_path": "Device.Ethernet.X_RDK_Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.2.WanStatus",
+    "param_name": "WanStatus",
+    "data_type": "string(mapped)",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDK_Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_Interface.2.WanValidated",
+    "param_name": "WanValidated",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.Ethernet.X_RDK_Interface.2",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.Ethernet.X_RDK_InterfaceNumberOfEntries",
+    "param_name": "X_RDK_InterfaceNumberOfEntries",
+    "data_type": "unsignedInt",
+    "writable": false,
+    "object_path": "Device.Ethernet",
+    "source": "auto",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.X_RDKCENTRAL-COM_EthernetWAN.ConfigureWan",
+    "param_name": "ConfigureWan",
+    "data_type": "boolean",
+    "writable": true,
+    "object_path": "Device.X_RDKCENTRAL-COM_EthernetWAN",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.X_RDKCENTRAL-COM_EthernetWAN.CurrentOperationalMode",
+    "param_name": "CurrentOperationalMode",
+    "data_type": "string",
+    "writable": false,
+    "object_path": "Device.X_RDKCENTRAL-COM_EthernetWAN",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.X_RDKCENTRAL-COM_EthernetWAN.LastKnownOperationalMode",
+    "param_name": "LastKnownOperationalMode",
+    "data_type": "string",
+    "writable": false,
+    "object_path": "Device.X_RDKCENTRAL-COM_EthernetWAN",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.X_RDKCENTRAL-COM_EthernetWAN.PostCfgWanFinalize",
+    "param_name": "PostCfgWanFinalize",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.X_RDKCENTRAL-COM_EthernetWAN",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.X_RDKCENTRAL-COM_EthernetWAN.RequestPhyStatus",
+    "param_name": "RequestPhyStatus",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.X_RDKCENTRAL-COM_EthernetWAN",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  },
+  {
+    "dm_path": "Device.X_RDKCENTRAL-COM_EthernetWAN.SelectedOperationalMode",
+    "param_name": "SelectedOperationalMode",
+    "data_type": "string",
+    "writable": true,
+    "object_path": "Device.X_RDKCENTRAL-COM_EthernetWAN",
+    "source": "xml",
+    "xml_file": "TR181-EthAgent.xml",
+    "build_flag": ""
+  }
+]
